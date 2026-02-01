@@ -28,7 +28,11 @@ $ npm run dev
 
 
 
-https://github.com/user-attachments/assets/39ab8a63-b24b-43ed-9bc2-295538d77142
+
+
+https://github.com/user-attachments/assets/7657a5f4-82b0-430c-b8ae-c3f0e318ab22
+
+
 
 
 
